@@ -1,0 +1,13 @@
+packages:
+  "react-hook-form": "Form state management"
+  "@hookform/resolvers": "Zod resolver for react-hook-form"
+  "zod": "Schema validation for the form"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to safely merge Tailwind CSS classes"
+  "date-fns": "Date utility library"
+
+images: []
+
+notes:
+  - "This is a frontend-only application with no backend API."
+  - "Form submissions will be simulated and handled via local state/toasts."

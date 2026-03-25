@@ -1,0 +1,165 @@
+Create a complete professional web page for a "User Information Form" used in an internal enterprise system (like banking, ERP, or government systems).
+
+Tech:
+- Use HTML, CSS, and optional JavaScript
+- Do NOT use heavy frameworks unless necessary
+- Focus on clean, maintainable structure
+
+Overall Design Style:
+- Clean, minimal, and professional (enterprise-grade UI)
+- Use soft, eye-friendly colors (light gray, white, muted blue)
+- Avoid dark heavy headers, gradients, or flashy colors
+- Consistent spacing, rounded corners (6–10px), and subtle shadows
+- Font: Inter, Roboto, or Open Sans
+
+-----------------------------------
+LAYOUT STRUCTURE
+-----------------------------------
+
+1. LEFT SIDEBAR (Fixed)
+- Width: 220px–250px
+- Light background (very light gray or soft blue)
+- Fixed position (full height)
+
+Sidebar Content:
+- Top: "Admin Panel" (small logo/title)
+- Menu items:
+  - System Administration
+  - Audit Trail Reports
+  - Dashboards
+  - Transactions
+  - Master Files
+  - File Maintenance
+  - Closing
+  - Accounting
+  - Member Reports
+  - Insurance Reports
+  - SA Reports
+  - Loan Reports
+
+Sidebar Design:
+- Icons on left, text beside it
+- Subtle hover effect (light highlight)
+- Active item highlighted (soft blue background)
+- Clean spacing between items
+- No strong colors
+
+-----------------------------------
+
+2. MAIN CONTENT AREA (Right side)
+
+A. SIMPLE HEADER (IMPORTANT)
+- REMOVE hero-style or dark header
+- Use a simple, clean header:
+  - Title: "User Information Form"
+  - Subtitle: "Please fill out all required fields accurately."
+- Left-aligned
+- Background: white or very light gray
+- Medium font size (not too large)
+- Add spacing below header (16–24px)
+
+-----------------------------------
+
+3. FORM CONTAINER
+
+- Centered or aligned with content
+- Max width: ~900px–1000px
+- White background
+- Rounded corners
+- Soft shadow
+- Padding: 20px–30px
+
+-----------------------------------
+
+4. FORM SECTIONS
+
+Group fields into sections with titles:
+
+A. Personal Information
+- First Name *
+- Middle Name
+- Last Name *
+- Previous Last Name
+- Gender (dropdown)
+- Birthdate (date picker)
+- Marital Status
+- Nationality
+- Height
+- Weight
+- Place of Birth
+
+B. Address Information
+- Unit Number
+- Street
+- Barangay
+- Municipality
+- Geographical Setting
+- Postal Code
+
+C. Contact & Business
+- Contact Number
+- Business Address
+- Business Type
+- Occupation / Livelihood
+- Monthly Income
+- Main Source of Income
+
+D. Identification
+- Type of ID
+- ID Number
+- Tax Identification Number (TIN)
+
+E. Family Information
+- Mother's Maiden First Name
+- Mother's Maiden Middle Name
+- Mother's Maiden Last Name
+
+F. Other
+- Education
+- Allow Duplicate (checkbox or toggle)
+
+-----------------------------------
+
+5. FORM DESIGN
+
+- Use 2-column layout for desktop
+- Labels ABOVE inputs
+- Clear input borders (light gray)
+- Focus state: soft blue border
+- Required fields marked with red asterisk (*)
+- Good spacing between fields
+
+-----------------------------------
+
+6. BUTTON
+
+- Add "Submit Registration" button
+- Color: muted blue or professional green
+- Rounded corners
+- Positioned at bottom right of form
+- Add hover effect (slightly darker)
+
+-----------------------------------
+
+7. RESPONSIVENESS
+
+- On smaller screens:
+  - Sidebar collapses or becomes hidden
+  - Form becomes single column
+
+-----------------------------------
+
+GOAL:
+
+The final UI should look like a REAL internal system used by companies or government offices:
+- Clean
+- Consistent
+- Easy to read
+- Not decorative or flashy
+- Professional and modern
+
+Avoid:
+- Big dark headers
+- Overdesigned UI
+- Bright or neon colors
+- Unnecessary animations
