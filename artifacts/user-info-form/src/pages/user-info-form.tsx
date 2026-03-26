@@ -63,30 +63,34 @@ export default function UserInfoFormPage() {
   };
 
   const SectionHeader = ({ title, description }: { title: string, description?: string }) => (
-    <div className="mb-6 mt-10 first:mt-2">
-      <h3 className="text-lg font-semibold text-slate-800 flex items-center gap-2">
-        {title}
-      </h3>
-      {description && <p className="text-sm text-slate-500 mt-1">{description}</p>}
-      <Separator className="mt-3 bg-slate-200" />
+    <div className="mb-5 mt-8 first:mt-0">
+      <div className="flex items-center gap-3 mb-3">
+        <div className="w-1 h-5 rounded-full bg-blue-500 shrink-0" />
+        <h3 className="text-[15px] font-semibold text-slate-800 tracking-tight">
+          {title}
+        </h3>
+      </div>
+      {description && <p className="text-sm text-slate-500 ml-4 mb-2">{description}</p>}
+      <Separator className="bg-slate-200" />
     </div>
   );
 
   return (
-    <div className="w-full max-w-[1000px] mx-auto py-8 px-4 sm:px-6 lg:px-8">
-      
-      <div className="mb-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+    <div className="w-full">
+      {/* Page header — clean top bar with border */}
+      <div className="bg-white border-b border-[#e5e7eb] px-6 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
-          <h1 className="text-3xl font-bold text-slate-900 tracking-tight">User Information Form</h1>
-          <p className="mt-2 text-slate-500">Complete the required fields to register a new member profile.</p>
+          <h1 className="text-xl font-semibold text-slate-900 tracking-tight">User Information Form</h1>
+          <p className="mt-0.5 text-sm text-slate-500">Please fill out all required fields accurately.</p>
         </div>
-        <Button variant="outline" className="gap-2 shrink-0 bg-white hover:bg-slate-50 text-slate-600 border-slate-200">
+        <Button variant="outline" className="gap-2 shrink-0 bg-white hover:bg-slate-50 text-slate-600 border-slate-200 text-sm h-9">
           <FileDown className="h-4 w-4" />
           Export Template
         </Button>
       </div>
 
-      <div className="bg-white rounded-2xl shadow-sm border border-slate-200/60 p-6 md:p-8">
+      <div className="px-6 py-6">
+      <div className="max-w-[900px] bg-white rounded-xl shadow-sm border border-slate-200 p-6 md:p-8">
         <Form {...form}>
           <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-8">
             
@@ -101,7 +105,7 @@ export default function UserInfoFormPage() {
                     <FormItem>
                       <FormLabel className="text-slate-700 font-medium">First Name <span className="text-destructive">*</span></FormLabel>
                       <FormControl>
-                        <Input placeholder="Enter first name" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                        <Input placeholder="Enter first name" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -114,7 +118,7 @@ export default function UserInfoFormPage() {
                     <FormItem>
                       <FormLabel className="text-slate-700 font-medium">Middle Name</FormLabel>
                       <FormControl>
-                        <Input placeholder="Enter middle name" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                        <Input placeholder="Enter middle name" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -127,7 +131,7 @@ export default function UserInfoFormPage() {
                     <FormItem>
                       <FormLabel className="text-slate-700 font-medium">Last Name <span className="text-destructive">*</span></FormLabel>
                       <FormControl>
-                        <Input placeholder="Enter last name" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                        <Input placeholder="Enter last name" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -140,7 +144,7 @@ export default function UserInfoFormPage() {
                     <FormItem>
                       <FormLabel className="text-slate-700 font-medium">Previous Last Name</FormLabel>
                       <FormControl>
-                        <Input placeholder="If applicable (e.g. maiden name)" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                        <Input placeholder="If applicable (e.g. maiden name)" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -154,7 +158,7 @@ export default function UserInfoFormPage() {
                       <FormLabel className="text-slate-700 font-medium">Gender <span className="text-destructive">*</span></FormLabel>
                       <Select onValueChange={field.onChange} defaultValue={field.value}>
                         <FormControl>
-                          <SelectTrigger className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20">
+                          <SelectTrigger className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500">
                             <SelectValue placeholder="Select gender" />
                           </SelectTrigger>
                         </FormControl>
@@ -175,7 +179,7 @@ export default function UserInfoFormPage() {
                     <FormItem>
                       <FormLabel className="text-slate-700 font-medium">Birthdate <span className="text-destructive">*</span></FormLabel>
                       <FormControl>
-                        <Input type="date" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20 text-slate-700" {...field} />
+                        <Input type="date" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500 text-slate-700" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -189,7 +193,7 @@ export default function UserInfoFormPage() {
                       <FormLabel className="text-slate-700 font-medium">Marital Status <span className="text-destructive">*</span></FormLabel>
                       <Select onValueChange={field.onChange} defaultValue={field.value}>
                         <FormControl>
-                          <SelectTrigger className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20">
+                          <SelectTrigger className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500">
                             <SelectValue placeholder="Select marital status" />
                           </SelectTrigger>
                         </FormControl>
@@ -211,7 +215,7 @@ export default function UserInfoFormPage() {
                     <FormItem>
                       <FormLabel className="text-slate-700 font-medium">Nationality</FormLabel>
                       <FormControl>
-                        <Input placeholder="Enter nationality" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                        <Input placeholder="Enter nationality" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -225,7 +229,7 @@ export default function UserInfoFormPage() {
                       <FormItem>
                         <FormLabel className="text-slate-700 font-medium">Height</FormLabel>
                         <FormControl>
-                          <Input placeholder="cm/ft" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                          <Input placeholder="cm/ft" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -238,7 +242,7 @@ export default function UserInfoFormPage() {
                       <FormItem>
                         <FormLabel className="text-slate-700 font-medium">Weight</FormLabel>
                         <FormControl>
-                          <Input placeholder="kg/lbs" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                          <Input placeholder="kg/lbs" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -252,7 +256,7 @@ export default function UserInfoFormPage() {
                     <FormItem>
                       <FormLabel className="text-slate-700 font-medium">Place of Birth</FormLabel>
                       <FormControl>
-                        <Input placeholder="City, Province/State" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                        <Input placeholder="City, Province/State" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -272,7 +276,7 @@ export default function UserInfoFormPage() {
                     <FormItem>
                       <FormLabel className="text-slate-700 font-medium">Unit / House Number</FormLabel>
                       <FormControl>
-                        <Input placeholder="e.g. Unit 1204 / Lot 5 Block 3" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                        <Input placeholder="e.g. Unit 1204 / Lot 5 Block 3" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -285,7 +289,7 @@ export default function UserInfoFormPage() {
                     <FormItem>
                       <FormLabel className="text-slate-700 font-medium">Street / Subdivision</FormLabel>
                       <FormControl>
-                        <Input placeholder="Street name" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                        <Input placeholder="Street name" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -298,7 +302,7 @@ export default function UserInfoFormPage() {
                     <FormItem>
                       <FormLabel className="text-slate-700 font-medium">Barangay / District</FormLabel>
                       <FormControl>
-                        <Input placeholder="Enter barangay" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                        <Input placeholder="Enter barangay" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -311,7 +315,7 @@ export default function UserInfoFormPage() {
                     <FormItem>
                       <FormLabel className="text-slate-700 font-medium">City / Municipality</FormLabel>
                       <FormControl>
-                        <Input placeholder="Enter city or municipality" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                        <Input placeholder="Enter city or municipality" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -325,7 +329,7 @@ export default function UserInfoFormPage() {
                       <FormLabel className="text-slate-700 font-medium">Geographical Setting</FormLabel>
                       <Select onValueChange={field.onChange} defaultValue={field.value}>
                         <FormControl>
-                          <SelectTrigger className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20">
+                          <SelectTrigger className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500">
                             <SelectValue placeholder="Select setting" />
                           </SelectTrigger>
                         </FormControl>
@@ -345,7 +349,7 @@ export default function UserInfoFormPage() {
                     <FormItem>
                       <FormLabel className="text-slate-700 font-medium">Postal / Zip Code</FormLabel>
                       <FormControl>
-                        <Input placeholder="e.g. 1000" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                        <Input placeholder="e.g. 1000" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -365,7 +369,7 @@ export default function UserInfoFormPage() {
                     <FormItem>
                       <FormLabel className="text-slate-700 font-medium">Primary Contact Number</FormLabel>
                       <FormControl>
-                        <Input placeholder="+63 900 000 0000" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                        <Input placeholder="+63 900 000 0000" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -378,7 +382,7 @@ export default function UserInfoFormPage() {
                     <FormItem>
                       <FormLabel className="text-slate-700 font-medium">Occupation / Livelihood</FormLabel>
                       <FormControl>
-                        <Input placeholder="Current job title" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                        <Input placeholder="Current job title" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -392,7 +396,7 @@ export default function UserInfoFormPage() {
                       <FormLabel className="text-slate-700 font-medium">Business Type / Industry</FormLabel>
                       <Select onValueChange={field.onChange} defaultValue={field.value}>
                         <FormControl>
-                          <SelectTrigger className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20">
+                          <SelectTrigger className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500">
                             <SelectValue placeholder="Select industry" />
                           </SelectTrigger>
                         </FormControl>
@@ -415,7 +419,7 @@ export default function UserInfoFormPage() {
                     <FormItem>
                       <FormLabel className="text-slate-700 font-medium">Business / Employer Address</FormLabel>
                       <FormControl>
-                        <Input placeholder="Full business address" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                        <Input placeholder="Full business address" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -429,7 +433,7 @@ export default function UserInfoFormPage() {
                       <FormLabel className="text-slate-700 font-medium">Estimated Monthly Income</FormLabel>
                       <Select onValueChange={field.onChange} defaultValue={field.value}>
                         <FormControl>
-                          <SelectTrigger className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20">
+                          <SelectTrigger className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500">
                             <SelectValue placeholder="Select range" />
                           </SelectTrigger>
                         </FormControl>
@@ -453,7 +457,7 @@ export default function UserInfoFormPage() {
                       <FormLabel className="text-slate-700 font-medium">Main Source of Income</FormLabel>
                       <Select onValueChange={field.onChange} defaultValue={field.value}>
                         <FormControl>
-                          <SelectTrigger className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20">
+                          <SelectTrigger className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500">
                             <SelectValue placeholder="Select source" />
                           </SelectTrigger>
                         </FormControl>
@@ -483,7 +487,7 @@ export default function UserInfoFormPage() {
                       <FormLabel className="text-slate-700 font-medium">Type of ID</FormLabel>
                       <Select onValueChange={field.onChange} defaultValue={field.value}>
                         <FormControl>
-                          <SelectTrigger className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20">
+                          <SelectTrigger className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500">
                             <SelectValue placeholder="Select ID" />
                           </SelectTrigger>
                         </FormControl>
@@ -506,7 +510,7 @@ export default function UserInfoFormPage() {
                     <FormItem>
                       <FormLabel className="text-slate-700 font-medium">ID Number</FormLabel>
                       <FormControl>
-                        <Input placeholder="Enter ID number" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                        <Input placeholder="Enter ID number" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -519,7 +523,7 @@ export default function UserInfoFormPage() {
                     <FormItem>
                       <FormLabel className="text-slate-700 font-medium">Tax ID Number (TIN)</FormLabel>
                       <FormControl>
-                        <Input placeholder="000-000-000-000" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                        <Input placeholder="000-000-000-000" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -539,7 +543,7 @@ export default function UserInfoFormPage() {
                     <FormItem>
                       <FormLabel className="text-slate-700 font-medium">First Name</FormLabel>
                       <FormControl>
-                        <Input placeholder="Mother's first name" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                        <Input placeholder="Mother's first name" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -552,7 +556,7 @@ export default function UserInfoFormPage() {
                     <FormItem>
                       <FormLabel className="text-slate-700 font-medium">Middle Name</FormLabel>
                       <FormControl>
-                        <Input placeholder="Mother's middle name" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                        <Input placeholder="Mother's middle name" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -565,7 +569,7 @@ export default function UserInfoFormPage() {
                     <FormItem>
                       <FormLabel className="text-slate-700 font-medium">Last Name</FormLabel>
                       <FormControl>
-                        <Input placeholder="Mother's maiden last name" className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20" {...field} />
+                        <Input placeholder="Mother's maiden last name" className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -586,7 +590,7 @@ export default function UserInfoFormPage() {
                       <FormLabel className="text-slate-700 font-medium">Highest Educational Attainment</FormLabel>
                       <Select onValueChange={field.onChange} defaultValue={field.value}>
                         <FormControl>
-                          <SelectTrigger className="bg-slate-50/50 border-slate-200 focus-visible:ring-primary/20">
+                          <SelectTrigger className="bg-slate-50/50 border-[#d1d5db] focus-visible:ring-2 focus-visible:ring-blue-500/20 focus-visible:border-blue-500">
                             <SelectValue placeholder="Select education level" />
                           </SelectTrigger>
                         </FormControl>
@@ -629,13 +633,13 @@ export default function UserInfoFormPage() {
               </div>
             </section>
 
-            <div className="pt-6 mt-10 border-t border-slate-200 flex items-center justify-end gap-4">
-              <Button type="button" variant="ghost" className="text-slate-600 border-slate-200 hover:bg-slate-100 px-6">
+            <div className="pt-5 mt-8 border-t border-[#e5e7eb] flex items-center justify-end gap-3">
+              <Button type="button" variant="ghost" className="text-slate-600 hover:bg-slate-100 px-6 h-9 text-sm">
                 Cancel
               </Button>
               <Button 
                 type="submit" 
-                className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-md shadow-primary/20 px-8 h-10 font-medium transition-all"
+                className="bg-primary hover:bg-primary/90 text-primary-foreground px-7 h-9 text-sm font-medium transition-colors"
                 disabled={form.formState.isSubmitting}
               >
                 {form.formState.isSubmitting ? "Submitting..." : "Submit Registration"}
@@ -644,6 +648,7 @@ export default function UserInfoFormPage() {
 
           </form>
         </Form>
+      </div>
       </div>
     </div>
   );

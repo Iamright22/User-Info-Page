@@ -1,0 +1,94 @@
+Refine and improve the existing User Information Form UI to reach a professional, production-level enterprise system design.
+
+Do NOT redesign everything. Improve and polish the current layout.
+
+-----------------------------------
+GOALS
+-----------------------------------
+- Make the UI feel like a real internal system (banking / ERP / admin dashboard)
+- Improve structure, alignment, and readability
+- Keep it clean, minimal, and professional
+
+-----------------------------------
+IMPROVEMENTS TO APPLY
+-----------------------------------
+
+1. HEADER IMPROVEMENT
+- Wrap the page title inside a clean top container
+- Add padding (16px–20px)
+- Add a subtle bottom border (#e5e7eb)
+- Keep background white
+- Title slightly bold, not oversized
+
+-----------------------------------
+
+2. CONTENT WIDTH CONTROL
+- Limit form container width:
+  max-width: 900px;
+- Center or align consistently with left margin
+- Prevent overly wide layout
+
+-----------------------------------
+
+3. SECTION HEADERS ENHANCEMENT
+- Increase font weight (600)
+- Slightly increase font size
+- Add spacing above sections (24px)
+- Optional:
+  - Add a subtle left border or icon
+  - Or light divider line
+
+-----------------------------------
+
+4. INPUT FIELD IMPROVEMENT
+- Increase border visibility:
+  border: 1px solid #d1d5db;
+- Add smooth focus state:
+  border-color: #3b82f6;
+- Ensure consistent height and spacing
+
+-----------------------------------
+
+5. FORM SPACING
+- Improve vertical spacing between fields (12px–16px)
+- Add more breathing room between sections
+
+-----------------------------------
+
+6. ACTION BUTTON AREA
+- Add a top divider above buttons
+- Increase padding for button container
+- Align buttons to the right
+- Keep primary button color consistent (muted blue)
+
+-----------------------------------
+
+7. ALIGNMENT FIX
+- Ensure:
+  - Title
+  - Form container
+  - Sections
+  all align on the same vertical axis
+
+-----------------------------------
+
+8. KEEP THESE INTACT
+- Sidebar design (already good)
+- Section grouping
+- Two-column layout
+- Clean color palette
+
+-----------------------------------
+
+FINAL RESULT:
+
+The UI should feel:
+- Structured
+- Balanced
+- Easy to scan
+- Professional and production-ready
+
+Avoid:
+- Overdesign
+- Dark headers
+- Fancy gradients

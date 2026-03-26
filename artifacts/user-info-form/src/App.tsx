@@ -2,7 +2,7 @@ import { Switch, Route, Router as WouterRouter } from "wouter";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import { SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
+import { SidebarProvider } from "@/components/ui/sidebar";
 import { AppSidebar } from "@/components/app-sidebar";
 import NotFound from "@/pages/not-found";
 import UserInfoFormPage from "@/pages/user-info-form";
@@ -58,19 +58,8 @@ function App() {
           <SidebarProvider style={style as React.CSSProperties}>
             <div className="flex min-h-screen w-full bg-background overflow-hidden">
               <AppSidebar />
-              <div className="flex flex-col flex-1 relative z-0 h-screen overflow-y-auto">
-                <header className="sticky top-0 z-50 flex items-center h-14 px-4 bg-background/80 backdrop-blur-md border-b border-border/50 shrink-0">
-                  <SidebarTrigger data-testid="button-sidebar-toggle" className="hover:bg-slate-100 text-slate-600" />
-                  <div className="ml-auto flex items-center gap-4">
-                    <div className="flex items-center gap-2">
-                      <div className="h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary font-semibold text-sm">
-                        AD
-                      </div>
-                      <span className="text-sm font-medium text-slate-700 hidden sm:inline-block">Admin User</span>
-                    </div>
-                  </div>
-                </header>
-                <main className="flex-1 w-full pb-12">
+              <div className="flex flex-col flex-1 relative z-0 h-screen overflow-y-auto bg-[#f5f6fa]">
+                <main className="flex-1 w-full">
                   <Router />
                 </main>
               </div>
