@@ -44,20 +44,20 @@ export function AppSidebar() {
   const [location] = useLocation();
 
   return (
-    <Sidebar className="border-r border-border/50">
-      <SidebarHeader className="px-6 py-6 flex items-center gap-3">
-        <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-primary-foreground shadow-sm">
-          <Building2 className="h-5 w-5" />
+    <Sidebar className="border-r border-[#e5e7eb]">
+      <SidebarHeader className="px-5 py-5 flex items-center gap-3 border-b border-[#e5e7eb]">
+        <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-primary-foreground shadow-sm shrink-0">
+          <Building2 className="h-4 w-4" />
         </div>
         <div className="flex flex-col">
-          <span className="font-semibold text-foreground tracking-tight">Enterprise Sys</span>
-          <span className="text-xs text-muted-foreground font-medium">Administration</span>
+          <span className="font-semibold text-[#111827] tracking-tight text-sm">Enterprise Sys</span>
+          <span className="text-xs text-[#6b7280]">Administration</span>
         </div>
       </SidebarHeader>
       <SidebarContent>
         <SidebarGroup>
           <SidebarGroupContent>
-            <SidebarMenu className="gap-1 px-3">
+            <SidebarMenu className="gap-0.5 px-3 pt-2">
               {navItems.map((item) => {
                 const isActive = item.exact ? location === item.url : location.startsWith(item.url) && item.url !== '/';
                 return (
@@ -66,15 +66,15 @@ export function AppSidebar() {
                       asChild 
                       isActive={isActive}
                       className={`
-                        py-5 px-3 rounded-lg transition-all duration-200
+                        py-2 px-3 rounded-md transition-all duration-150
                         ${isActive 
-                          ? 'bg-primary/10 text-primary font-medium hover:bg-primary/15' 
-                          : 'text-sidebar-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground'
+                          ? 'bg-blue-50 text-blue-700 font-semibold hover:bg-blue-50/80 border border-blue-100' 
+                          : 'text-[#374151] hover:bg-[#f3f4f6] hover:text-[#111827] font-normal'
                         }
                       `}
                     >
-                      <Link href={item.url} className="flex items-center gap-3 w-full">
-                        <item.icon className={`h-4 w-4 ${isActive ? 'text-primary' : 'text-muted-foreground'}`} />
+                      <Link href={item.url} className="flex items-center gap-2.5 w-full text-sm">
+                        <item.icon className={`h-4 w-4 shrink-0 ${isActive ? 'text-blue-600' : 'text-[#9ca3af]'}`} />
                         <span>{item.title}</span>
                       </Link>
                     </SidebarMenuButton>
